@@ -48,17 +48,6 @@ I enjoy building web apps that look clean, work well, and are easy to use. I wor
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | What it is | Tech |
-|---|---|---|
-| [**CARES Front-End**](https://github.com/Cares-Tel-U/cares-fe) | Campus facility damage reporting system for Telkom University. Users can send a report on one short form page. *(ASE Laboratory)* | ![React](https://img.shields.io/badge/-React-2F6FDE?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [**Arajut Front-End**](https://github.com/M-Amir-Ash/arajut-frontend) | Online shop for handmade crochet products with product management, dashboard, order management, and REST API integration. *(Chevalier Lab)* | ![React](https://img.shields.io/badge/-React-2F6FDE?style=flat-square&logo=react&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [**ChevalierLab**](https://github.com/lalafadillah/ChevalierLab) | Weekly notes and progress on HTML, CSS, JavaScript, React, and Next.js. | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![Next.js](https://img.shields.io/badge/-Next.js-374151?style=flat-square&logo=nextdotjs&logoColor=white) |
-| [**E-Commerce Cakeshop**](https://github.com/lalafadillah/web-e-commers-cakeshop) | Modern and responsive e-commerce interface built with pure HTML and CSS. | ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-2F6FDE?style=flat-square&logo=css3&logoColor=white) |
-
----
-
 <p align="center">
   <i>"Never stop learning, because technology never stops changing."</i> 🔥
 </p>
