@@ -12,12 +12,12 @@
 ## 👋 About Me
 
 Hi, I'm Lala, a Diploma student in Applied Software Engineering at Telkom University.
-I enjoy building web apps that look clean, work well, and are easy to use. I work mainly on the front-end, and I am growing my back-end skills to become a full-stack developer.
+I enjoy building web and mobile apps that look clean, work well, and are easy to use. I work mainly on the front-end, and I am growing my back-end and mobile development skills to become a full-stack developer.
 
 - 🎯 **Goal:** Junior Software Engineer.
-- 🌱 **Learning now:** Laravel, REST API, and full-stack project structure
+- 🌱 **Learning now:** Kotlin Android, Laravel, REST API, and full-stack project structure
 - 🤝 **Team player:** I have worked with UI/UX, System Analyst, QA, and Backend teams
-- 💬 **Ask me about:** React, Next.js, responsive UI, and team collaboration
+- 💬 **Ask me about:** React, responsive UI, and team collaboration
 
 ---
 
@@ -29,14 +29,18 @@ I enjoy building web apps that look clean, work well, and are easy to use. I wor
 ![CSS3](https://img.shields.io/badge/CSS3-2F6FDE?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-2F6FDE?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-FFFFFF?style=flat-square&logo=nextdotjs&logoColor=black&labelColor=FFFFFF&color=FFFFFF)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2F6FDE?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Mobile Development**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 
 **Back-End & Database**
 
 ![PHP](https://img.shields.io/badge/PHP-2F6FDE?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-E34F26?style=flat-square&logo=laravel&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E34F26?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4CAF50?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2F6FDE?style=flat-square&logo=postgresql&logoColor=white)
 
@@ -45,6 +49,9 @@ I enjoy building web apps that look clean, work well, and are easy to use. I wor
 ![Git](https://img.shields.io/badge/Git-E34F26?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-374151?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-2F6FDE?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
